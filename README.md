@@ -2,7 +2,7 @@
 
 **A Mechanical Vacuum Research Framework — Rasel Khan**
 
-[Research archive on Zenodo](https://zenodo.org/communities/tension-field-theory/) · [ORCID](https://orcid.org/0009-0009-0094-9340) · [Research contact](mailto:Rasel.Khan.TFT@gmail.com)
+[Research archive on Zenodo](https://zenodo.org/communities/tension-field-theory/) · [ORCID](https://orcid.org/0009-0009-0094-9340) · [Google Scholar](https://scholar.google.com/citations?user=RiPjDC0AAAAJ) · [Research contact](mailto:Rasel.Khan.TFT@gmail.com)
 
 Tension Field Theory (TFT) is a developing theoretical-physics framework that investigates whether vacuum structure, matter, radiation, gravity, and quantum phenomena can be described through the constitutive mechanics of a structured vacuum.
 
