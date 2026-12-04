@@ -26,10 +26,10 @@ The [Tension Field Theory community on Zenodo](https://zenodo.org/communities/te
 | Research record | Scope | Access |
 | --- | --- | --- |
 | **Tension Field Theory: A Mechanical Constitution of Vacuum, Gravity, Quantum Structure, and Cosmic Kinematics** | The evolving monograph describing the broader TFT framework, its proposed architecture, and its applications. | [Monograph DOI](https://doi.org/10.5281/zenodo.23129653) |
-| **Tension Field Theory: Collected Papers** | Foundational Papers I–V: vacuum constitution, lattice dynamics, gravitational optics, matter-wave dynamics and measurement resolution, and photon transport and redshift consistency. | [Collection DOI](https://doi.org/10.5281/zenodo.2327042) |
-| **Tension Field Theory: Emergent Electrodynamics and Lattice Gauge Mechanics (Collected Papers I–VI)** | Six studies of electromagnetic correspondence and gauge mechanics in the proposed dual-phase FCC model. | [Zenodo collection](https://zenodo.org/communities/tension-field-theory/) |
+| **Tension Field Theory: Collected Papers** | Foundational Papers I–V: vacuum constitution, lattice dynamics, gravitational optics, matter-wave dynamics and measurement resolution, and photon transport and redshift consistency. | [Collection DOI](https://doi.org/10.5281/zenodo.23272042) |
+| **Tension Field Theory: Emergent Electrodynamics and Lattice Gauge Mechanics (Collected Papers I–VI)** | Six studies of electromagnetic correspondence and gauge mechanics in the proposed dual-phase FCC model. | [Paper DOI](https://doi.org/10.5281/zenodo.23828402) |
 | **Tension Field Theory: Applied Physics** | Application-focused studies of detector dynamics, FCC wave-operator benchmarks, and power and loss budgets for coherent evanescent transport. | [Collection DOI](https://doi.org/10.5281/zenodo.23272347) |
-| **Kinetic Coupling and Polarization-Resolved Dispersion in a Micropolar FCC Medium: A Constitutive Model Motivated by Tension Field Theory** | A standalone constitutive study of kinetic coupling and polarization-resolved propagation in a micropolar FCC medium. | [Zenodo collection](https://zenodo.org/communities/tension-field-theory/) |
+| **Kinetic Coupling and Polarization-Resolved Dispersion in a Micropolar FCC Medium: A Constitutive Model Motivated by Tension Field Theory** | A standalone constitutive study of kinetic coupling and polarization-resolved propagation in a micropolar FCC medium. | [Paper DOI](https://doi.org/10.5281/zenodo.23443006) |
 
 The two links labeled **Zenodo collection** open the community listing, where the corresponding record can be selected by title. Paper numbering is specific to each research series; foundational Paper I and electrodynamics Paper I are different articles.
 
