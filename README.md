@@ -70,7 +70,8 @@ The monograph's concept DOI is **10.5281/zenodo.23129653**. For a particular equ
 
 **Rasel Khan**  
 Independent Researcher, Los Angeles, California, USA  
-**ORCID:** [0009-0009-0094-9340](https://orcid.org/0009-0009-0094-9340)  
+**ORCID:** [0009-0009-0094-9340](https://orcid.org/0009-0009-0094-9340) 
+**Google Scholar:** [Rasel Khan](https://scholar.google.com/citations?user=RiPjDC0AAAAJ) 
 **Research email:** [Rasel.Khan.TFT@gmail.com](mailto:Rasel.Khan.TFT@gmail.com)
 
 Independent checks, mathematical corrections, reproducibility reports, and constructive criticism are welcome. Please identify the document version, relevant section or equation, and the reasoning or calculation supporting the concern.
